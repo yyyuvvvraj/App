@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <string name="app_name">Crop Recommendation</string>
+    <string name="choose_photo">Choose Photo</string>
+    <string name="crop_advice">Crop Advice</string>
+    <string name="diagnose_leaf">Diagnose Leaf</string>
+    <string name="fetch_market">Fetch Market</string>
+    <string name="fetch_recommendations">Fetch Recommendations</string>
+    <string name="market_prices">Market Prices</string>
+    <string name="take_photo">Take Photo</string>
+    <style name="Theme.CropRec" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+    </style>
+</resources>

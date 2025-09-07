@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.croprec.app-debug-35:/layout_activity_market.xml.flat",
+        "source": "com.example.croprec.app-main-37:/layout/activity_market.xml"
+    },
+    {
+        "merged": "com.example.croprec.app-debug-35:/layout_activity_diagnose_leaf.xml.flat",
+        "source": "com.example.croprec.app-main-37:/layout/activity_diagnose_leaf.xml"
+    },
+    {
+        "merged": "com.example.croprec.app-debug-35:/layout_activity_main.xml.flat",
+        "source": "com.example.croprec.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.croprec.app-debug-35:/layout_activity_crop_advice.xml.flat",
+        "source": "com.example.croprec.app-main-37:/layout/activity_crop_advice.xml"
+    }
+]

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">फसल सिफारिश</string>
+    <string name="choose_photo">फोटो चुनें</string>
+    <string name="crop_advice">फसल सलाह</string>
+    <string name="diagnose_leaf">पत्ती जांच</string>
+    <string name="fetch_market">बाजार प्राप्त करें</string>
+    <string name="fetch_recommendations">सिफारिश लाएँ</string>
+    <string name="market_prices">बाजार भाव</string>
+    <string name="take_photo">फोटो लें</string>
+</resources>
